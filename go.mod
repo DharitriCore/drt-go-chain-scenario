@@ -6,7 +6,7 @@ require (
 	github.com/DharitriCore/drt-go-bigint v0.0.0-20261204103141-adfc02ba2ad2
 	github.com/DharitriCore/drt-go-chain-core v0.0.0-20261202095302-bc9922cc14b4
 	github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b
-	github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261203131428-0cad233e2e3d
+	github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261211065715-dec31290452c
 	github.com/TwiN/go-color v1.4.1
 	github.com/stretchr/testify v1.11.1
 	github.com/urfave/cli/v2 v2.27.7

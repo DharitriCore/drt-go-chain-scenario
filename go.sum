@@ -4,8 +4,8 @@ github.com/DharitriCore/drt-go-chain-core v0.0.0-20261202095302-bc9922cc14b4 h1:
 github.com/DharitriCore/drt-go-chain-core v0.0.0-20261202095302-bc9922cc14b4/go.mod h1:3MnnhhYGK+7OPstEotK4c1dgUyVN+lb1y6xvs/2Yj1c=
 github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b h1:1vPZXxFbb+ip2/AaIUT37eFfm91jKNtD/Qn5LESbE+g=
 github.com/DharitriCore/drt-go-chain-logger v0.0.0-20261202121647-752f55496d4b/go.mod h1:uPPKRRhirePOV9mUR2Hrg60Wtt/2M45pa+gDZ/0q/Cc=
-github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261203131428-0cad233e2e3d h1:dCSV66FKBKz9F+K0eI3INA1gdpcOXw4lk6fBGvR4x6c=
-github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261203131428-0cad233e2e3d/go.mod h1:sCUyEviWAxSLP53KsGiWH8dfzU2UggAkTCvTFOzP3aE=
+github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261211065715-dec31290452c h1:P9I3z8SpFdWZQER8CzOouH26xNu/P/ddRsF9TX3aa/s=
+github.com/DharitriCore/drt-go-chain-vm-common v0.0.0-20261211065715-dec31290452c/go.mod h1:sCUyEviWAxSLP53KsGiWH8dfzU2UggAkTCvTFOzP3aE=
 github.com/TwiN/go-color v1.4.1 h1:mqG0P/KBgHKVqmtL5ye7K0/Gr4l6hTksPgTgMk3mUzc=
 github.com/TwiN/go-color v1.4.1/go.mod h1:WcPf/jtiW95WBIsEeY1Lc/b8aaWoiqQpu5cf8WFxu+s=
 github.com/btcsuite/btcd/btcutil v1.2.0 h1:p3+S2g3Q+7G5NOh4Ji+2UrBOrg5Z0Q4ykzShWG1Dhgs=
